@@ -1,0 +1,26 @@
+# EDA Tools & Simulation
+work/
+myenv/
+.claude/
+transcript
+*.wlf
+*.vcd
+*.asdb
+*.jou
+*.log
+*.pb
+*.mif
+*.tcl
+*.log
+*.txt
+*.backup
+
+run -all
+
+DEBUG_REPORT.md
+LEVEL_SHIFT_FIX.md
+
+# Compiled objects
+*.o
+*.out
+
